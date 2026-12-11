@@ -1,0 +1,33 @@
+name: business_manager
+description: "Ứng dụng Quản lý Doanh nghiệp - Kho hàng, Nhân sự, Bán hàng, Báo cáo doanh thu."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Lưu trữ dữ liệu bền vững
+  sqflite: ^2.4.2
+  sqflite_common_ffi: ^2.3.6 # SQLite cho Windows/Linux/macOS và unit test
+  sqflite_common_ffi_web: ^1.0.0 # SQLite cho Web (WebAssembly)
+  path: ^1.9.0
+  shared_preferences: ^2.5.3 # Lưu phiên đăng nhập
+
+  # Tiện ích
+  intl: any # phiên bản do flutter_localizations quyết định
+  crypto: ^3.0.6 # Băm mật khẩu SHA-256
+  google_fonts: ^6.2.1 # Font Be Vietnam Pro (hỗ trợ đầy đủ dấu tiếng Việt)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
